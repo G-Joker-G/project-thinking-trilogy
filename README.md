@@ -1,6 +1,6 @@
 # Project Thinking Trilogy (项目思考三部曲)
 
-A Cowork skill that brings structured thinking methodology to your AI assistant. Inspired by Socratic questioning, first principles thinking, and Occam's Razor — distilled into a practical three-step framework for project decision-making.
+A Cowork skill that brings structured thinking methodology to your AI assistant. Inspired by Socratic questioning, first principles thinking, and Occam's Razor — distilled into a practical three-step framework for project decision-making.The idea for this skill comes from ShaneCodeStudio, refined and distilled from his videos
 
 ## What It Does
 
