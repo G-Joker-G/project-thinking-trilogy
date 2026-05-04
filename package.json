@@ -1,0 +1,22 @@
+{
+  "name": "project-thinking-trilogy",
+  "version": "1.0.0",
+  "description": "A Cowork skill: structured thinking framework using Socratic questioning, first principles, and Occam's Razor for project decision-making",
+  "keywords": [
+    "cowork",
+    "skill",
+    "thinking",
+    "decision-making",
+    "first-principles",
+    "socratic",
+    "occam",
+    "product",
+    "strategy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
